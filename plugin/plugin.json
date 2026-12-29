@@ -1,0 +1,14 @@
+{
+  "name": "graphmaker",
+  "displayName": "GraphMaker",
+  "description": "100% local multi-language code graph MCP server and interactive Explorer UI for local folders (SVN/Git) and remote Git repositories, with C++/Qt/Visual Studio and optional clangd LSP support.",
+  "version": "0.1.0",
+  "author": "Dolgov Mikhail",
+  "repository": "https://github.com/dakotalamp3/GraphMaker",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Index this workspace with GraphMaker and show graph stats",
+    "Open the GraphMaker Explorer and analyze change impact for a key class",
+    "Trace call paths and recall architectural decisions saved for this repository"
+  ]
+}
